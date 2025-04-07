@@ -6,7 +6,7 @@ Actions are not used by themselves, but rather are plugged in as the result of a
 
 # Action targets
 
-The majority of actions target one or more units. {TBD}
+The majority of actions target one or more units. This could either be a unit owned by the person causing an action to occur (e.g. the viewer using a chat command), or the targets can be randomly selected according to some criteria. It is important to read and understand [how action targeting works](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_TargetsUnits).
 
 # Action classes
 
