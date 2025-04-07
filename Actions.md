@@ -8,6 +8,12 @@ Actions are not used by themselves, but rather are plugged in as the result of a
 
 The majority of actions target one or more units. This could either be a unit owned by the person causing an action to occur (e.g. the viewer using a chat command), or the targets can be randomly selected according to some criteria. It is important to read and understand [how action targeting works](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_TargetsUnits).
 
+# Action validity
+
+Before any action is used, Twitch Integration will first check whether it is valid. Validity depends on the action, its target, and the current game state. For example, if an action's effect is to fully heal a unit, it might be considered invalid if the target is not injured. Similarly, an action to remove ammo from a gun would be invalid if the gun is already empty.
+
+The upshot of this is that actions won't be considered if they aren't valid. For example, when [rolling the dice](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_RollTheDice), only valid actions are in the outcome list. However, this also means that chat commands may appear to do nothing if their associated actions aren't valid when the command is used. Keep this in mind when setting up custom Twitch events.
+
 # Action classes
 
 The following action classes are available from the Twitch Integration mod. For details on each action type and how to set them up, visit their individual pages.
