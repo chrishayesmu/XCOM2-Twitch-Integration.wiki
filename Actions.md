@@ -8,11 +8,11 @@ The following action classes are available from the Twitch Integration mod:
 
 | Class | Target | Works in Tactical | Works in Strategy | Description | 
 | ----- | ------ | ----------------- | ----------------- | ----------- |
-| ActivateAbility  | Units | Yes | No | Immediately activates an ability on a unit, targeting that unit. If the ability doesn't exist on the unit, it will be granted for the duration of the battle. |
-| CombineActions  | Special | Yes | Yes | |
-| ConsoleCommand | N/A | Yes | Yes | |
-| ModifyActionPoints | Units | Yes | No | |
-| ModifyAmmo | Units | Yes | No | |
-| RollTheDice | Units | Yes | No | |
-| SpawnUnits | N/A | Yes | No | |
-| TimeoutUser | Units | Yes | Yes | |
+| [ActivateAbility](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_ActivateAbility) | Units | Yes | No | Immediately activates an ability on a unit, targeting that unit. If the ability doesn't exist on the unit, it will be granted for the duration of the battle. |
+| [CombineActions](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_CombineActions) | Special | Yes | Yes | |
+| [ConsoleCommand](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_ConsoleCommand) | N/A | Yes | Yes | |
+| [ModifyActionPoints](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_ModifyActionPoints) | Units | Yes | No | |
+| [ModifyAmmo](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_ModifyAmmo) | Units | Yes | No | |
+| [RollTheDice](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_RollTheDice) | Units | Yes | No | |
+| [SpawnUnits](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_SpawnUnits) | N/A | Yes | No | |
+| [TimeoutUser](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_TimeoutUser) | Units | Yes | Yes | |
