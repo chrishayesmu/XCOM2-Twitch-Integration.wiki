@@ -34,9 +34,11 @@ The following configuration values are available for filtering targets:
 
 | Field | Type | Default | Description | 
 | ----- | ---- | ------- | ----------- |
-| UnitTeams | Array of ETeam | Empty | |
-| IncludeCivilians | Boolean | False | |
-| IncludeConcealed | Boolean | False | |
-| IncludeDead      | Boolean | False | |
-| IncludeLiving    | Boolean | False | |
-| RequireNotImmuneToDamageTypes | Array of names | Empty | |
+| UnitTeams | Array of ETeam | Empty | Unit must belong to one of the teams in this list to be a valid target. If empty, any team is valid. Values can be eTeam_Neutral, eTeam_One, eTeam_Two, eTeam_XCom, eTeam_Alien, eTeam_TheLost, or eTeam_Resistance. |
+| IncludeCivilians | Boolean | False | Whether civilians are valid targets. Keep in mind that friendly and enemy VIPs are civilians, and having them spontaneously combust might not be desired. |
+| IncludeConcealed | Boolean | False | Whether concealed units are valid targets. |
+| IncludeDead      | Boolean | False | Whether dead units are valid targets. |
+| IncludeLiving    | Boolean | False | Whether living units are valid targets. |
+| RequireNotImmuneToDamageTypes | Array of names | Empty | If a unit is immune to any of the damage types in this list, they are not a valid target. This can be used to avoid a wasted action, such as trying to set a target on fire if they're immune to burning. |
+| RequireInjured | Boolean | False | If true, only injured units are valid. This will prevent dead units from being selected, even if IncludeDead is true. |
+| RequireTwitchOwner | Boolean | False | If true, only units with an assigned Twitch owner are valid. |
