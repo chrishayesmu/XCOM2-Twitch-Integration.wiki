@@ -42,3 +42,10 @@ The following configuration values are available for filtering targets:
 | RequireNotImmuneToDamageTypes | Array of names | Empty | If a unit is immune to any of the damage types in this list, they are not a valid target. This can be used to avoid a wasted action, such as trying to set a target on fire if they're immune to burning. |
 | RequireInjured | Boolean | False | If true, only injured units are valid. This will prevent dead units from being selected, even if IncludeDead is true. |
 | RequireTwitchOwner | Boolean | False | If true, only units with an assigned Twitch owner are valid. |
+
+There is additional configuration related to prioritization:
+
+| Field | Type | Default | Description | 
+| ----- | ---- | ------- | ----------- |
+| NumTargets | | | |
+| SelectBaseOn | | | |
