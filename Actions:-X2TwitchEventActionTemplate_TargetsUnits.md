@@ -28,4 +28,15 @@ The unit needs to exist where the game is. If you're in the middle of a mission,
 
 # How random targeting works
 
-When random targeting is in use, there are many ways to determine who the targets should be.
+When random targeting is in use, there are many factors to determine who the targets should be. The action will first filter out units that aren't eligible to be targeted, then prioritize the remaining targets per configuration. For example, an action may target only enemies that are not immune to stun, then prioritize the matching unit with the highest HP.
+
+The following configuration values are available for filtering targets:
+
+| Field | Type | Default | Description | 
+| ----- | ---- | ------- | ----------- |
+| UnitTeams | Array of ETeam | Empty | |
+| IncludeCivilians | Boolean | False | |
+| IncludeConcealed | Boolean | False | |
+| IncludeDead      | Boolean | False | |
+| IncludeLiving    | Boolean | False | |
+| RequireNotImmuneToDamageTypes | Array of names | Empty | |
