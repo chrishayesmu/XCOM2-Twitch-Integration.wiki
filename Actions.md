@@ -8,6 +8,18 @@ Actions are not used by themselves, but rather are plugged in as the result of a
 
 The majority of actions target one or more units. This could either be a unit owned by the person causing an action to occur (e.g. the viewer using a chat command), or the targets can be randomly selected according to some criteria. It is important to read and understand [how action targeting works](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_TargetsUnits).
 
+## Naming conventions
+
+Among the actions added by Twitch Integration, there is a convention for naming actions based on what they target. This helps keep them straight while digging through the many config files in use. I would strongly advise anyone adding custom actions to follow the same convention.
+
+Actions are named `TwitchAction_{ActionEffect}_{NumTargets}{TargetTeam}`.
+
+* `ActionEffect` is a quick description of what the action does, e.g. `GrowUnitModel` or `FullyHeal`. 
+* `NumTargets` describes how many units the action targets, which is either `One` or `All` for actions included with Twitch Integration. 
+* `TargetTeam` describes which teams are eligible targets; Twitch Integration uses `Ally` or `Allies` to mean XCOM + Resistance units, `Enemy` or `Enemies` to mean any of the enemy teams (alien, Lost, or TeamOne/TeamTwo for modded enemies), and `Target` or `Targets` for actions which are team-agnostic. If adding actions that can target any team plus civilians, use `Unit` or `Units` instead.
+
+Following this, we can easily tell that `TwitchAction_GrowUnitModel_AllEnemies` will make every enemy large; that `TwitchAction_BecomeInvincible_OneAlly` will make a friendly unit unkillable; and that `TwitchAction_MediumDetonation_OneTarget` is going to explode somebody, somewhere.
+
 # Action validity
 
 Before any action is used, Twitch Integration will first check whether it is valid. Validity depends on the action, its target, and the current game state. For example, if an action's effect is to fully heal a unit, it might be considered invalid if the target is not injured. Similarly, an action to remove ammo from a gun would be invalid if the gun is already empty.
