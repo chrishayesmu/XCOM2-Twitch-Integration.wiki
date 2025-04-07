@@ -1,8 +1,14 @@
+# Overview
+
 **Actions** are the basic building block of Twitch events. An action causes something to occur: usually in the game world, but possibly not. In-game actions could be healing a unit, summoning reinforcements, or granting a temporary stat buff. Out-of-game actions would include starting a Twitch poll or timing out a user from chat. These are only examples; much more is possible, especially for modders willing to write some code.
 
 Actions are not used by themselves, but rather are plugged in as the result of a [chat command](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Chat-Commands), [channel point reward](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Channel-Point-Rewards), or [poll result](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Polls). They can also be used for the outcomes of other actions, such as when [rolling the dice](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions:-X2TwitchEventActionTemplate_RollTheDice).
 
-## Action classes
+# Action targets
+
+The majority of actions target one or more units. {TBD}
+
+# Action classes
 
 The following action classes are available from the Twitch Integration mod. For details on each action type and how to set them up, visit their individual pages.
 
