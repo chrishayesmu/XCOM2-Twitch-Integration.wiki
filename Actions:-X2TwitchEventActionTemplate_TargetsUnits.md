@@ -15,3 +15,13 @@ then the action will **not** use random targeting; it will target the viewer's u
 ## 1. Tying an action to a viewer
 
 This means that the viewer is directly and solely responsible for the action being invoked. Currently, that means they've used a [chat command](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Chat-Commands) or [channel point reward](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Channel-Point-Rewards). Other action triggers, such as [polls](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Polls), aren't directly tied to any single viewer, and will therefore always use random targeting.
+
+## 2. Viewer owns a unit in-game
+
+This rule is straightforward; whether the viewer owns a unit. This could be a random raffle in the current mission, or a soldier granted to the unit, etc.
+
+## 3. Viewer's unit exists in the current game context
+
+The unit needs to exist where the game is. If you're in the middle of a mission, and the viewer owns a unit that's sitting back in the Avenger's barracks, then the action won't be able to target it.
+
+(Note that modded actions added by others may choose not to enforce this rule. For example, someone could add an action that calls in a viewer's unit from the barracks as reinforcements. This rule holds for actions added by Twitch Integration itself, though.)
