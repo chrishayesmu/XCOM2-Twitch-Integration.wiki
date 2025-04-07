@@ -25,3 +25,7 @@ This rule is straightforward; whether the viewer owns a unit. This could be a ra
 The unit needs to exist where the game is. If you're in the middle of a mission, and the viewer owns a unit that's sitting back in the Avenger's barracks, then the action won't be able to target it.
 
 (Note that modded actions added by others may choose not to enforce this rule. For example, someone could add an action that calls in a viewer's unit from the barracks as reinforcements. This rule holds for actions added by Twitch Integration itself, though.)
+
+# How random targeting works
+
+When random targeting is in use, there are many ways to determine who the targets should be.
