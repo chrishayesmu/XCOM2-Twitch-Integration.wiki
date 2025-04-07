@@ -12,6 +12,6 @@ Unit targeting depends on the context in which an action is used. In general,
 
 then the action will **not** use random targeting; it will target the viewer's unit.
 
-## Tying an action to a viewer
+## 1. Tying an action to a viewer
 
-This means that the viewer is directly and solely responsible for the action being invoked. Currently, that means they've used a [chat command](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Chat-Commands) or [channel point reward](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Channel-Point-Rewards).
+This means that the viewer is directly and solely responsible for the action being invoked. Currently, that means they've used a [chat command](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Chat-Commands) or [channel point reward](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Channel-Point-Rewards). Other action triggers, such as [polls](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Polls), aren't directly tied to any single viewer, and will therefore always use random targeting.
