@@ -47,5 +47,5 @@ There is additional configuration related to prioritization:
 
 | Field | Type | Default | Description | 
 | ----- | ---- | ------- | ----------- |
-| NumTargets | | | |
-| SelectBaseOn | | | |
+| NumTargets | Integer | 0 | How many random targets to apply this action to. May apply to less if there aren't enough valid targets available. |
+| SelectBasedOn | ETwitchUnitSelectionCriteria | eTwitchUSC_Random | How to prioritize random targets. Value can be eTwitchUSC_Random, eTwitchUSC_HighestHP, eTwitchUSC_LowestHP, eTwitchUSC_LeastHPMissing, or eTwitchUSC_MostHPMissing. |
