@@ -34,7 +34,7 @@ The following configuration values are available for filtering targets:
 
 | Field | Type | Default | Description | 
 | ----- | ---- | ------- | ----------- |
-| UnitTeams | Array of ETeam | Empty | Unit must belong to one of the teams in this list to be a valid target. If empty, any team is valid. Values can be eTeam_Neutral, eTeam_One, eTeam_Two, eTeam_XCom, eTeam_Alien, eTeam_TheLost, or eTeam_Resistance. |
+| UnitTeams | Array of `ETeam` | Empty | Unit must belong to one of the teams in this list to be a valid target. If empty, any team is valid. Values can be `eTeam_Neutral`, `eTeam_One`, `eTeam_Two`, `eTeam_XCom`, `eTeam_Alien`, `eTeam_TheLost`, or `eTeam_Resistance`. |
 | IncludeCivilians | Boolean | False | Whether civilians are valid targets. Keep in mind that friendly and enemy VIPs are civilians, and having them spontaneously combust might not be desired. |
 | IncludeConcealed | Boolean | False | Whether concealed units are valid targets. |
 | IncludeDead      | Boolean | False | Whether dead units are valid targets. |
@@ -48,4 +48,4 @@ There is additional configuration related to prioritization:
 | Field | Type | Default | Description | 
 | ----- | ---- | ------- | ----------- |
 | NumTargets | Integer | 0 | How many random targets to apply this action to. May apply to less if there aren't enough valid targets available. |
-| SelectBasedOn | ETwitchUnitSelectionCriteria | eTwitchUSC_Random | How to prioritize random targets. Value can be eTwitchUSC_Random, eTwitchUSC_HighestHP, eTwitchUSC_LowestHP, eTwitchUSC_LeastHPMissing, or eTwitchUSC_MostHPMissing. |
+| SelectBasedOn | `ETwitchUnitSelectionCriteria` | `eTwitchUSC_Random` | How to prioritize random targets. Value can be `eTwitchUSC_Random`, `eTwitchUSC_HighestHP`, `eTwitchUSC_LowestHP`, `eTwitchUSC_LeastHPMissing`, or `eTwitchUSC_MostHPMissing`. |
