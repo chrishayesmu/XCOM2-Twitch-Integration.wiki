@@ -2,6 +2,8 @@
 
 [X2TwitchEventActionTemplate_TargetsUnits](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/blob/master/Twitch%20Integration/Src/TwitchIntegration/Classes/X2TwitchEventActionTemplate_TargetsUnits.uc#L4) is the base class for most Twitch Integration [actions](https://github.com/chrishayesmu/XCOM2-Twitch-Integration/wiki/Actions). It provides functionality for randomly selecting targets according to some criteria, and also allows for validating targets in contexts where they aren't randomly selected.
 
+# Validity rules
+
 # How unit targeting works
 
 Unit targeting depends on the context in which an action is used. In general,
@@ -10,7 +12,7 @@ Unit targeting depends on the context in which an action is used. In general,
 2. That viewer owns a unit in-game, and
 3. That unit exists in the current game context
 
-then the action will **not** use random targeting; it will target the viewer's unit.
+then the action will **not** use random targeting; it will target the viewer's unit. Note though that if the viewer's unit is not a valid target, the action will not execute.
 
 ## 1. Tying an action to a viewer
 
